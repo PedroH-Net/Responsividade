@@ -1,0 +1,79 @@
+nav {
+    background-color: gray;
+    color: white;
+    margin: 0px;
+    height: auto;
+    padding: 200px;
+    size: 100px;
+    cursor: pointer;
+
+}
+
+nav a {
+    background-color: gray;
+    color: white !important;
+    height: auto;
+    padding: 200px;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color:yellow !important;
+}
+
+h1 {
+    margin: 100px;
+}
+
+h2 {
+    margin: 50px;
+}
+
+h3 {
+    margin: 50px;
+}
+
+p {
+    margin: 10px;
+}
+
+
+body {
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+}
+
+.tema-escuro {
+    background-color: black;
+    color: white;
+}
+
+.btn {
+    background-color: gray;
+    margin: 20px;
+}
+
+.btn a {
+    background-color: white;
+    color: white !important;
+}
+
+.card {
+    color: black;
+    margin-bottom: 20px;
+    margin: 30px;
+}
+
+.card a {
+    color: black;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: gray;
+    color: white;
+    margin: 50px;
+    padding: 10px;
+    cursor: alias;
+}
